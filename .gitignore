@@ -1,0 +1,13 @@
+# Environments
+.venv/
+env/
+venv/
+
+# Data & caches
+data/*.csv
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
